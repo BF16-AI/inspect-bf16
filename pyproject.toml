@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inspect-bf16"
+version = "0.1.0"
+description = "Inspect AI Model API extension for bf16.ai 1M-context uncensored open-weight models"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "BF16 Team", email = "hello@bf16.ai" }]
+keywords = ["inspect-ai", "llm", "evaluation", "bf16", "openai-compatible"]
+dependencies = [
+  "inspect-ai>=0.3.100",
+  "openai>=1.60.0",
+]
+
+[project.urls]
+Homepage = "https://bf16.ai"
+Documentation = "https://bf16.ai/docs"
+Repository = "https://github.com/BF16-AI/inspect-bf16"
+
+[project.entry-points.inspect_ai]
+bf16 = "inspect_bf16._registry"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/inspect_bf16"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
