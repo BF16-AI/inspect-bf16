@@ -42,6 +42,7 @@ All live models from `GET https://api.bf16.ai/v1/models` work directly with the 
 - `bf16/deepseek/deepseek-v4.1-flash-uncensored`
 - `bf16/zai-org/glm-5.3-flash-uncensored`
 - `bf16/zai-org/glm-5.3-uncensored`
+- `bf16/zai-org/glm-5.4-uncensored` (slower output than GLM-5.3)
 - `bf16/moonshotai/kimi-k3.1-pro-uncensored`
 - `bf16/qwen/qwen4-35b-a3b-uncensored`
 

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "inspect-bf16"
-version = "0.1.0"
+version = "0.1.1"
 description = "Inspect AI Model API extension for bf16.ai 1M-context uncensored open-weight models"
 readme = "README.md"
 license = { text = "MIT" }
