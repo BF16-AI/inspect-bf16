@@ -18,6 +18,7 @@ class BF16API(OpenAICompatibleAPI):
     - ``bf16/deepseek/deepseek-v4.1-flash-uncensored``
     - ``bf16/deepseek/deepseek-v4.1-flash-uncensored-fast``
     - ``bf16/zai-org/glm-5.3-uncensored``
+    - ``bf16/zai-org/glm-5.4-uncensored``
     - ``bf16/zai-org/glm-5.3-flash-uncensored``
     - ``bf16/moonshotai/kimi-k3.1-pro-uncensored``
     - ``bf16/qwen/qwen4-35b-a3b-uncensored``
